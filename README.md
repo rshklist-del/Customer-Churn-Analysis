@@ -99,9 +99,5 @@ This dashboard enables business teams to:
 
 ---
 
----
-
-## 📬 Contact
-
 **Author**: Rustam Shaikh  
 
